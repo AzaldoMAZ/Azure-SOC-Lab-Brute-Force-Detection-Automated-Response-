@@ -4,8 +4,8 @@ A cloud SOC lab built on Microsoft Sentinel and Azure Logic Apps. An internet-ex
 
 | Metric | Value |
 |---|---|
-| Failed logons captured | ~1.2 million in 24 hours |
-| Source locations | 30+ countries |
+| Failed logons captured | ~1.2 million (attack-map workbook total) |
+| Source locations | Attackers across 5 continents |
 | Alerts generated | 1,819 in 7 days |
 | Incidents created | 33 in 7 days |
 | Analytics rules | 3 (MITRE T1110, Credential Access) |
